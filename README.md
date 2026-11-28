@@ -28,8 +28,8 @@ I'm a full-stack software engineer who has been building since 2020, focused on 
 
 - 🚀 CEO at **[Rodstar Tech Devs](https://rodstartechdevs.co.ke)**, building software, digital infrastructure and AI-powered systems
 - 💳 Building payment, reconciliation and automation tooling for the Kenyan market
-- 🎓 Completed the **Zindua** full-stack program and **OPSWAT** cybersecurity training
-- 📚 Studying BCom Business Administration, so I think in code *and* in business outcomes
+- 🎓 Completed the **Software Engineering** full-stack program and **OPSWAT** cybersecurity training
+- 📚 Studying Business Administration, so I think in code *and* in business outcomes
 - 🌍 Based in Kenya, building with a global perspective
 
 > The best way to learn engineering is to build, break things, fix them and keep shipping.
